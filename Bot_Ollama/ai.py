@@ -43,7 +43,7 @@ _client_lock = threading.Lock()
 
 
 def _get_ollama_url() -> str:
-    # Читаем в момент вызова, а не при импорте: к этому времени .env уже загружен
+
     return (
         os.getenv("OLLAMA_URL")
         or os.getenv("OLLAMA_BASE_URL")
@@ -101,7 +101,6 @@ def get_user_messages_and_model(
     model = user_config.get("model")
     prompt = user_config.get("prompt", "")
 
-    # Ollama не авторизует по ключу — доступ и лимиты решаются по user_id
     if not model or model not in AVAILABLE_MODELS.values():
         raise ValueError(f"Model is not configured for user {user_id}")
     if not isinstance(prompt, str):
