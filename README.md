@@ -103,7 +103,7 @@ Current application limits:
 - Maximum queue waiters: 20
 - Maximum behavior prompt: 1,000 characters
 - Maximum .txt file size: 20 KB
-- Maximum stored chat history: 20 messages
+- Maximum stored chat history: 120 messages
 
 ## Storage
 
